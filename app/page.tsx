@@ -84,7 +84,7 @@ useEffect(() => {
     
     try {
       if (new Date() < REGISTRATION_START_TIME) {
-        alert("아직 수강신청 오픈 전입니다! (6월 24일 13:20 오픈)");
+        alert("아직 수강신청 오픈 전입니다! (6월 26일 13:20 오픈)");
         return;
       }
 
